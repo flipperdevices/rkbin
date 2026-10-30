@@ -1,5 +1,20 @@
 # RV1103B Release Note
 
+## rv1103b_ddr_864MHz{_tb}_v1.10.bin
+
+| Date       | File                              | Build commit | Severity  |
+| ---------- | --------------------------------- | ------------ | --------- |
+| 2026-10-30 | rv1103b_ddr_864MHz{_tb}_v1.10.bin | fb09338405   | important |
+
+### Fixed
+
+| Index | Severity  | Update                                  | Issue description                   | Issue source |
+| ----- | --------- | --------------------------------------- | ----------------------------------- | ------------ |
+| 1     | important | Fix slice1 gate training result restore | Improve DDR3 stability              | -            |
+| 2     | important | Adjust rd/wr training pattern data      | Improve small DDR2 (64MB) stability | -            |
+
+------
+
 ## rv1103b_spl_v5_v1.00.bin
 
 | Date       | File                     | Build commit | Severity  |
