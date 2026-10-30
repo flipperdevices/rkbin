@@ -1,5 +1,21 @@
 # RV1103B Release Note
 
+## rv1103b_spl_v1.03.bin
+
+| Date       | File                  | Build commit | Severity  |
+| ---------- | :-------------------- | ------------ | -------- |
+| 2026-11-02 | rv1103b_spl_v1.03.bin | 61d57e5f96d | important |
+
+### Fixed
+
+| Index | Severity  | Update                                                                                                     | Issue description                                            | Issue source |
+| ----- | --------- | ---------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------ | ------------ |
+| 1     | important | Rewrite the core/isp/enc/npu pvtpll compatible strings in the kernel DTB to the rv1106bs ones at boot       | Avoid using the rv1103b pvtpll configuration on RV1106BS     | -            |
+| 2     | moderate  | Make SPI NAND continuous read configurable                                                                  | -                                                            | -            |
+| 3     | moderate  | Unify GPT reserved block alignment for SPI NOR and NAND                                                     | -                                                            | -            |
+
+------
+
 ## rv1103b_ddr_864MHz{_tb}_v1.10.bin
 
 | Date       | File                              | Build commit | Severity  |
