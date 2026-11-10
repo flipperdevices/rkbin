@@ -1,5 +1,19 @@
 # RV1103B Release Note
 
+## rv1103b_ddr_864MHz{_tb}_v1.11.bin
+
+| Date       | File                              | Build commit | Severity  |
+| ---------- | --------------------------------- | ------------ | --------- |
+| 2026-11-10 | rv1103b_ddr_864MHz{_tb}_v1.11.bin | 044581fe5d   | important |
+
+### Fixed
+
+| Index | Severity  | Update                                             | Issue description                                                                      | Issue source |
+| ----- | --------- | -------------------------------------------------- | -------------------------------------------------------------------------------------- | ------------ |
+| 1     | important | Fix PHY_CTRL_REG_0_1 restore after rd/wr training  | DRAM access becomes unstable when the two slices train to different half_cas_en values | -            |
+
+------
+
 ## rv1103b_spl_v1.03.bin
 
 | Date       | File                  | Build commit | Severity  |
