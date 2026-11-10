@@ -156,8 +156,8 @@ function process_args()
 		exit 1
 	fi
 
-	if [ -f "${ARG_KEY_DIR}/aes128.key" ]; then
-		AES_KEY="${ARG_KEY_DIR}/aes128.key"
+	if [ -f "${ARG_KEY_DIR}/aes128-key.bin" ]; then
+		AES_KEY="${ARG_KEY_DIR}/aes128-key.bin"
 	fi
 
 	if grep -q '^CONFIG_FIT_CIPHER=y' "${SIGN_CONFIG}" || \
@@ -169,7 +169,7 @@ function process_args()
 function check_aes_key()
 {
 	if [ ! -f "${AES_KEY}" ] || [ "$(wc -c < "${AES_KEY}")" -ne 16 ]; then
-		echo "ERROR: ${ARG_KEY_DIR}/aes128.key must be a 16-byte AES-128 key"
+		echo "ERROR: ${ARG_KEY_DIR}/aes128-key.bin must be a 16-byte AES-128 key"
 		exit 1
 	fi
 }
