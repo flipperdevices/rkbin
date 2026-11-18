@@ -1,5 +1,18 @@
 # PX30 Release Note
 
+## px30_bl32_v2.23.bin
+
+| 时间       | 文件                | 编译 commit | 重要程度 |
+| ---------- | :------------------ | ----------- | -------- |
+| 2026-11-18 | px30_bl32_v2.23.bin | 10a982668   | 重要     |
+
+### New
+
+1. 支持 OPTEE_OS 向 U-Boot 传递内存占用信息，U-Boot 据此预留对应内存。
+2. CRYPTO SERVICE新增HUK派生KEY进行CIPHER和AEAD运算接口，用于REE侧调用。
+
+------
+
 ## px30_usbplug_spinand_cont_v1.43.bin
 
 | 时间       | 文件                                   | 编译 commit  | 重要程度 |

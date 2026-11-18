@@ -1,5 +1,18 @@
 # PX30 Release Note
 
+## px30_bl32_v2.23.bin
+
+| Date       | File                | Build Commit | Severity  |
+| ---------- | ------------------- | ------------ | --------- |
+| 2026-11-18 | px30_bl32_v2.23.bin | 10a982668    | important |
+
+### New
+
+1. Support OPTEE_OS to pass memory usage information to U-Boot, which reserves the corresponding memory accordingly.
+2. Crypto Service adds new interfaces for CIPHER and AEAD operations using HUK-derived keys for REE-side invocation.
+
+------
+
 ## px30_usbplug_spinand_cont_v1.43.bin
 
 | Date       | File                                          | Build commit | Severity |
