@@ -1,5 +1,18 @@
 # RV1103B Release Note
 
+## rv1103b_tee_ta_v1.08.bin
+
+| 时间       | 文件                     | 编译 commit | 重要程度 |
+| ---------- | :----------------------- | ----------- | -------- |
+| 2026-12-03 | rv1103b_tee_ta_v1.08.bin | 8ad3dceb0   | 重要     |
+
+### New
+
+1. 开启CFG_RK_CRYPTO_SERVICE，支持HUK派生KEY计算AEAD/CIPHER。
+2. libcrypto支持ML-DSA。
+
+------
+
 ## rv1103b_ddr_864MHz{_tb}_v1.11.bin
 
 | 时间       | 文件                              | 编译 commit | 重要程度 |

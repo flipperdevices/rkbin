@@ -1,5 +1,18 @@
 # RV1103B Release Note
 
+## rv1103b_tee_ta_v1.08.bin
+
+| Date       | File                     | Build commit | Severity  |
+| ---------- | :----------------------- | ------------ | --------- |
+| 2026-12-03 | rv1103b_tee_ta_v1.08.bin | 8ad3dceb0    | important |
+
+### New
+
+1. `CFG_RK_CRYPTO_SERVICE` enabled, supporting AEAD/CIPHER operations with HUK-derived keys.
+2. Add ML-DSA support to `libcrypto`.
+
+------
+
 ## rv1103b_ddr_864MHz{_tb}_v1.11.bin
 
 | Date       | File                              | Build commit | Severity  |
