@@ -1,5 +1,23 @@
 # PX30 Release Note
 
+## px30_bl32_v2.24.bin
+
+| Date       | File                | Build Commit | Severity  |
+| ---------- | ------------------- | ------------ | --------- |
+| 2026-12-03 | px30_bl32_v2.24.bin | 8ad3dceb0    | important |
+
+### New
+
+1. Add ML-DSA support to `libcrypto`.
+
+### Fixed
+
+| Index | Severity | Update | Issue description | Issue source |
+| ----- | -------- | ------ | ----------------- | ------------ |
+| 1     | important | Fix decryption failure of GCM algorithm with HUK-derived keys when the input length is not a multiple of 16 bytes. | GCM decryption with HUK-derived keys reports an error for input lengths that are not multiples of 16 bytes. | 664591 |
+
+------
+
 ## px30_bl32_v2.23.bin
 
 | Date       | File                | Build Commit | Severity  |
