@@ -1,5 +1,15 @@
 # RK182X Release Note
 
+## rk1820_ddr_v1.17.bin
+
+| Date       | File                 | Build commit | Severity |
+| ---------- | :------------------- | ------------ | -------- |
+| 2026-12-09 | rk1820_ddr_v1.17.bin | 801359734e   | moderate |
+
+### New
+
+1. Add RK1828J/RK1820E/RK1828F support.
+
 ------
 
 ## rk1820_ddr_v1.16.bin
