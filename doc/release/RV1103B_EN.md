@@ -1,5 +1,19 @@
 # RV1103B Release Note
 
+## rv1103b_tee_ta_v1.09.bin
+
+| Date       | File                     | Build commit | Severity |
+| ---------- | :----------------------- | ------------ | -------- |
+| 2026-12-16 | rv1103b_tee_ta_v1.09.bin | a6a3de9b4    | moderate |
+
+### Fixed
+
+| Index | Severity | Update                                                       | Issue description                     | Issue source |
+| ----- | -------- | ------------------------------------------------------------ | ------------------------------------- | ------------ |
+| 1     | moderate | On this eFuse platform, the OEM key index is restricted to 0 only. | The returned error code is incorrect. | -            |
+
+------
+
 ## rv1103b_tee_ta_v1.08.bin
 
 | Date       | File                     | Build commit | Severity  |
