@@ -1,5 +1,25 @@
 # rv1126b Release Note
 
+## rv1126b_bl32_v1.10.bin
+
+| Date       | File                   | Build commit | Severity  |
+| ---------- | :--------------------- | ------------ | --------- |
+| 2026-12-18 | rv1126b_bl32_v1.10.bin | 1005d2a44    | important |
+
+### New
+
+1. Add DICE UDS read/write interfaces to the uboot_storedata_otp PTA.
+2. Add HUK-derived key AEAD and cipher operations to the crypto_service PTA.
+3. Enable the trusted_keys early TA on rv1126b.
+
+### Fixed
+
+| Index | Severity  | Update                                                       | Issue description                                            | Issue source |
+| ----- | --------- | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------ |
+| 1     | important | Fix AES-GCM decrypt double-fetch and in-place decryption order, and remove ce_aes_ctr_encrypt() for compliance | AES-GCM may fail compliance tests or decrypt incorrectly | 658801       |
+
+------
+
 ## rv1126b_bl32_v1.09.bin
 
 | Date       | File                   | Build commit | Severity  |
